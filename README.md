@@ -1,6 +1,6 @@
 # Productivity-Tracker
 A productivity tracker for all the users who wants to quit doomscrolling.
-# TimeLens — Kinetic Clarity Productivity Station
+# TRACK-ON-METER — Kinetic Clarity Productivity Station
 
 > **"See where your day actually goes, and what to do about it."**  
 > *Theme:* Time Management | *Format:* Hackathon Build | *Design System:* Kinetic Clarity (from `Frontend/`)
